@@ -1,0 +1,8 @@
+{
+  "name": "HARGEISA BUS PAY",
+  "short_name": "HBP Driver",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f6f4",
+  "theme_color": "#08794e"
+}
